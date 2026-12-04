@@ -1,0 +1,13 @@
+PROJECT 3: Banking System
+
+Hostname: localhost
+Port: 1521
+Service name:FREEPDB1
+
+username/password
+-----------------
+
+SYS/password as sysdba
+MANAGER_USER/PASS_M
+USER1/PASS_U1
+USER2/PASS_U2 then USER2/NEWPASS_U2
